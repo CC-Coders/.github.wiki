@@ -75,6 +75,6 @@ TODO
 # 8.	Restrições
 TODO
 <br>
-# 9	Recursos adicionais:
+# 9.	Recursos adicionais:
 TODO
 <br>
