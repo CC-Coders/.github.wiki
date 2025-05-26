@@ -1,4 +1,4 @@
-<h1 align="center">Painel de Notas</h1>
+<h1 align="center">Nome Projeto</h1>
 <br>
 
 # 1. Sumário
