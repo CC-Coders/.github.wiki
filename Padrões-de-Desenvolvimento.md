@@ -5,7 +5,8 @@ https://marketplace.visualstudio.com/items?itemName=GabrielFelipePersike.fluig-a
 ## Datasets
 É importante garantir nos Dataset a validação de error, impedindo que ocorram erros silenciosos.
 
-`function createDataset(fields, constraints, sortFields) {
+`
+function createDataset(fields, constraints, sortFields) {
     try {
         var constraints = getConstraints(constraints);
         lancaErroSeConstraintsObrigatoriasNaoInformadas(constraints, ["IDMOV"]);
@@ -65,15 +66,18 @@ function lancaErroSeConstraintsObrigatoriasNaoInformadas(constraints, listConstr
     } catch (error) {
         throw error;
     }
-}`
+}
+`
 
 Dessa forma, na chamada do dataset, para realizarmos a validação será muito mais simples
 
-` var ds = DatasetFactory.getDataset("nomeDataset", null,[],null);
+`
+var ds = DatasetFactory.getDataset("nomeDataset", null,[],null);
 
 if (ds.values[0].STATUS != "SUCCESS") {
     // throw error;
 }
 else{
     var RESULT = JSON.parse(ds.values[0].RESULT);
-}`
+}
+`
