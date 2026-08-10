@@ -1,0 +1,1 @@
+Este documento registrará a forma de trabalhar com o Git e Github na Castilho
