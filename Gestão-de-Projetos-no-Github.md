@@ -1,0 +1,1 @@
+Este documento servirá como um guia para a Gestão de Projetos no Github
